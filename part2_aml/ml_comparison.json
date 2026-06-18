@@ -1,0 +1,471 @@
+{
+  "suspicious_labeled_transactions": 18,
+  "agreement_rate": 0.9828,
+  "f1_score": 0.9714,
+  "rows": [
+    {
+      "transaction_id": "TX000001",
+      "timestamp": "2026-06-01T09:43:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0188,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000002",
+      "timestamp": "2026-06-01T11:21:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0374,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000003",
+      "timestamp": "2026-06-01T13:56:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.2749,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000004",
+      "timestamp": "2026-06-01T15:40:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1619,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000005",
+      "timestamp": "2026-06-01T17:04:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0556,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000006",
+      "timestamp": "2026-06-01T17:54:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.3123,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000007",
+      "timestamp": "2026-06-01T19:01:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0812,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000008",
+      "timestamp": "2026-06-01T22:26:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.023,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000009",
+      "timestamp": "2026-06-01T23:11:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0226,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000010",
+      "timestamp": "2026-06-02T00:16:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.059,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000011",
+      "timestamp": "2026-06-02T01:46:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1475,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000012",
+      "timestamp": "2026-06-02T02:38:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0744,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000013",
+      "timestamp": "2026-06-02T03:01:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0517,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000014",
+      "timestamp": "2026-06-02T04:48:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0453,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000015",
+      "timestamp": "2026-06-02T05:37:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0373,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000016",
+      "timestamp": "2026-06-02T08:24:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0318,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000017",
+      "timestamp": "2026-06-02T11:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.6614,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000018",
+      "timestamp": "2026-06-02T12:11:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0326,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000019",
+      "timestamp": "2026-06-02T13:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.7881,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000020",
+      "timestamp": "2026-06-02T13:01:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1089,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000021",
+      "timestamp": "2026-06-02T15:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.8265,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000022",
+      "timestamp": "2026-06-02T16:43:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0456,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000023",
+      "timestamp": "2026-06-02T17:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.9135,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000024",
+      "timestamp": "2026-06-02T18:58:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.099,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000025",
+      "timestamp": "2026-06-02T19:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.9689,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000026",
+      "timestamp": "2026-06-02T21:07:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.2121,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000027",
+      "timestamp": "2026-06-03T00:36:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0586,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000028",
+      "timestamp": "2026-06-03T02:03:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0338,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000029",
+      "timestamp": "2026-06-03T04:44:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0919,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000030",
+      "timestamp": "2026-06-03T08:00:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0481,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000031",
+      "timestamp": "2026-06-03T09:05:00",
+      "rule_label": 1,
+      "ml_prediction": 0,
+      "ml_probability": 0.3061,
+      "agreement": false
+    },
+    {
+      "transaction_id": "TX000032",
+      "timestamp": "2026-06-03T09:10:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.9991,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000033",
+      "timestamp": "2026-06-03T09:15:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000034",
+      "timestamp": "2026-06-03T09:20:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000035",
+      "timestamp": "2026-06-03T09:25:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000036",
+      "timestamp": "2026-06-03T09:30:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000037",
+      "timestamp": "2026-06-03T09:33:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.2099,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000038",
+      "timestamp": "2026-06-03T09:35:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000039",
+      "timestamp": "2026-06-03T10:11:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1682,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000040",
+      "timestamp": "2026-06-03T13:01:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1776,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000041",
+      "timestamp": "2026-06-03T13:50:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1283,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000042",
+      "timestamp": "2026-06-03T17:41:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.0928,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000043",
+      "timestamp": "2026-06-03T20:33:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.3504,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000044",
+      "timestamp": "2026-06-03T22:45:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1119,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000045",
+      "timestamp": "2026-06-04T00:48:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.2601,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000046",
+      "timestamp": "2026-06-04T01:28:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.3671,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000047",
+      "timestamp": "2026-06-04T03:10:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1703,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000048",
+      "timestamp": "2026-06-04T06:22:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1681,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000049",
+      "timestamp": "2026-06-04T09:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.6118,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000050",
+      "timestamp": "2026-06-04T09:57:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.4105,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000051",
+      "timestamp": "2026-06-04T10:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.9538,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000052",
+      "timestamp": "2026-06-04T11:00:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.5809,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000053",
+      "timestamp": "2026-06-04T13:32:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.3314,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000054",
+      "timestamp": "2026-06-04T15:45:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.2608,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000055",
+      "timestamp": "2026-06-04T17:56:00",
+      "rule_label": 0,
+      "ml_prediction": 0,
+      "ml_probability": 0.1182,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000056",
+      "timestamp": "2026-06-04T22:56:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 0.9999,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000057",
+      "timestamp": "2026-06-05T02:56:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    },
+    {
+      "transaction_id": "TX000058",
+      "timestamp": "2026-06-05T06:56:00",
+      "rule_label": 1,
+      "ml_prediction": 1,
+      "ml_probability": 1.0,
+      "agreement": true
+    }
+  ]
+}

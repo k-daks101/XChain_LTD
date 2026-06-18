@@ -1,0 +1,3 @@
+# Bonus ML Recommendation
+
+For a regulated VASP like XChain, I would recommend keeping the rules engine as the primary control and using the ML model as a secondary triage tool. The rules are deterministic, auditable, and easy to explain to compliance staff and regulators, which matters most for hard requirements such as sanctions screening and reporting thresholds. A lightweight classifier can still add value by ranking alerts, spotting patterns the rules do not capture well, and reducing manual review load, but it should sit beside the rules rather than replace them until it is validated on much larger, well-governed historical data.
